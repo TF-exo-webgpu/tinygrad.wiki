@@ -65,3 +65,15 @@ Shader '' parsing error: unknown type: 'f16'
       - So we are out of luck until it's implemented for wgpu or we move to dawn
 
 Next steps: look into dawn implementations
+
+- Tried merging https://github.com/tinygrad/tinygrad/pull/8646 into WIP
+
+```
+RuntimeError: Failed to request device: [WGPURequestDeviceStatus_Error] Invalid feature required: Requested feature FeatureName::ShaderF16 is not supported.
+    at CreateDeviceInternal (/__w/webgpu-dawn-binaries/webgpu-dawn-binaries/build/_deps/dawn-src/src/dawn/native/Adapter.cpp:326)
+```
+
+- My device does not seem to support FP16 with dawn https://github.com/tinygrad/tinygrad/pull/8646#issuecomment-2625682851
+  - Is it possible to patch dawn?
+  - Maybe try with wgpu experimental implementation?
+  - Maybe try to check if llama3 can be run without fp16 (quantize?)
