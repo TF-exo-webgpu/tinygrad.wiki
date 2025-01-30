@@ -82,3 +82,4 @@ RuntimeError: Failed to request device: [WGPURequestDeviceStatus_Error] Invalid 
 
 Next step: check if https://github.com/gfx-rs/wgpu/pull/5701 can be used for tinygrad's webgpu implementation
   - wpmed92 (author of dawn replacement implementation) was already in the issue discussing the feature asking for an ETA: https://github.com/gfx-rs/wgpu/issues/4384
+  - Although, FF does not seem to support fp16 https://developer.mozilla.org/en-US/docs/Web/API/GPUSupportedFeatures#browser_compatibility
