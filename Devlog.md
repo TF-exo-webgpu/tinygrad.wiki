@@ -77,3 +77,8 @@ RuntimeError: Failed to request device: [WGPURequestDeviceStatus_Error] Invalid 
   - Is it possible to patch dawn?
   - Maybe try with wgpu experimental implementation?
   - Maybe try to check if llama3 can be run without fp16 (quantize?)
+
+- Gave patching dawn a look. At first glance, I could not find any reference to FP16 support per device.
+
+Next step: check if https://github.com/gfx-rs/wgpu/pull/5701 can be used for tinygrad's webgpu implementation
+  - wpmed92 (author of dawn replacement implementation) was already in the issue discussing the feature asking for an ETA: https://github.com/gfx-rs/wgpu/issues/4384
